@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Orbitron:wght@500;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(241, 245, 249, 1);
+  background:
+    radial-gradient(circle at top, rgba(48, 84, 204, 0.35), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(176, 69, 255, 0.2), transparent 28%),
+    #03050e;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(69, 208, 255, 0.35);
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Orbitron", "Noto Sans SC", sans-serif;
+  }
+}
